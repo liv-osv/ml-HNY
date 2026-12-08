@@ -99,7 +99,7 @@ canvas.width = CW; canvas.height = CH;
 // grains are written straight into a pixel buffer, which allows a different color per grain
 const frameImg = ctx.createImageData(CW, CH);
 const buf32 = new Uint32Array(frameImg.data.buffer);
-const BLACK = 0xff000000;
+const BLACK = 0xff111111;
 const GS = Math.max(1, Math.round(GRAIN * dpr));   // grain size in device pixels
 
 // 256-step lookup along the palette, packed as little-endian ABGR
