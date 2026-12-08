@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>⊹ ₊ ⁺‧₊˚ Cymatic "snowflakes"˚₊‧⁺ ₊ ⊹ Happy New Year from the MIT Media Lab [embed version] ⊹</title>
+<title>[embed version] ⊹ ₊ ⁺‧₊˚ Cymatic "snowflakes"˚₊‧⁺ ₊ ⊹ Happy New Year from the MIT Media Lab ⊹</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   html, body { margin: 0; background: #000; }
@@ -99,7 +99,7 @@ canvas.width = CW; canvas.height = CH;
 // grains are written straight into a pixel buffer, which allows a different color per grain
 const frameImg = ctx.createImageData(CW, CH);
 const buf32 = new Uint32Array(frameImg.data.buffer);
-const BLACK = 0xff111111;
+const BLACK = 0xff16161d;
 const GS = Math.max(1, Math.round(GRAIN * dpr));   // grain size in device pixels
 
 // 256-step lookup along the palette, packed as little-endian ABGR
